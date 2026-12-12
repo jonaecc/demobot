@@ -2,6 +2,7 @@
 
 ## Estructura del repositorio
 
+
 ```
 tu-repo/
 ├── main.py                          ← entry point headless
