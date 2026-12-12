@@ -93,6 +93,7 @@ En Railway → tu servicio → Logs, deberías ver:
 📊 Estado | precio=... | balance=... | pnl_dia=...
 ```
 
+
 ## Parámetros en config.json
 
 | Campo | Descripción | Valor recomendado |
